@@ -1,0 +1,6 @@
+chdb>=4.5
+dagster>=1.13
+pandas>=3.0
+requests
+matplotlib
+tabulate
